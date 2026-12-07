@@ -1,0 +1,27 @@
+fileFormatVersion: 2
+guid: e6a6893b3054cd64db793a0d38670fec
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - catalogPanel: {instanceID: 0}
+  - gridGenerator: {instanceID: 0}
+  - peasant: {fileID: 11400000, guid: a474e81dccd684844aa217158a82e418, type: 2}
+  - warrior: {fileID: 11400000, guid: aaf3eaef20390674692819a3deb8f93f, type: 2}
+  - knight: {fileID: 11400000, guid: 48134949cfcc5ee448ede10f6e1606ba, type: 2}
+  - crossbowman: {fileID: 11400000, guid: ecb71d56163def5499549de0d06b36c3, type: 2}
+  - cavalry: {fileID: 11400000, guid: 2c1ff1ef46986c54fb0a4d08f3398de7, type: 2}
+  - armored: {fileID: 11400000, guid: 8572ae9490c53c4449d5f939f695a385, type: 2}
+  - archer: {fileID: 11400000, guid: acdd7710da97e3a41a35a06791a59053, type: 2}
+  - peasantButton: {instanceID: 0}
+  - warriorButton: {instanceID: 0}
+  - knightButton: {instanceID: 0}
+  - crossbowmanButton: {instanceID: 0}
+  - cavalryButton: {instanceID: 0}
+  - armoredButton: {instanceID: 0}
+  - archerButton: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
